@@ -65,7 +65,7 @@
 			"usernameEmail": "Ім'я користувача або email",
 			"usernamePlaceholder": "наприклад, Максим",
 			"email": "Е.скринька",
-			"emailPlaceholder": "напр. maksym{'@'}vikunja.io",
+			"emailPlaceholder": "напр. maksym{'@'}example.com",
 			"password": "Пароль",
 			"passwordPlaceholder": "Ваш пароль",
 			"forgotPassword": "Поновити пароль?",

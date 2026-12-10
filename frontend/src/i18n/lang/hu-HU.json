@@ -65,7 +65,7 @@
 			"usernameEmail": "Felhasználónév vagy e-mail cím",
 			"usernamePlaceholder": "Például: frigyes",
 			"email": "E-mail cím",
-			"emailPlaceholder": "Például: frigyes{'@'}vikunja.io",
+			"emailPlaceholder": "Például: frigyes{'@'}example.com",
 			"password": "Jelszó",
 			"passwordPlaceholder": "A jelszavad",
 			"forgotPassword": "Elfelejtetted a jelszad?",

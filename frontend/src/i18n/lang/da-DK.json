@@ -64,7 +64,7 @@
 			"usernameEmail": "Brugernavn eller e-mailadresse",
 			"usernamePlaceholder": "f.eks. Frederick",
 			"email": "E-mailadresse",
-			"emailPlaceholder": "f.eks. frederic{'@'}vikunja.io",
+			"emailPlaceholder": "f.eks. frederic{'@'}example.com",
 			"password": "Kodeord",
 			"passwordPlaceholder": "Din adgangskode",
 			"forgotPassword": "Har du glemt din adgangskode?",

@@ -37,7 +37,7 @@
 			"usernameEmail": "Korisničko ime ili Email adresa",
 			"usernamePlaceholder": "primjer frane",
 			"email": "E-mail adresa",
-			"emailPlaceholder": "primjer frane{'@'}vikunja.io",
+			"emailPlaceholder": "primjer frane{'@'}example.com",
 			"password": "Lozinka",
 			"forgotPassword": "Zaboravili ste lozinku?",
 			"resetPassword": "Ponovno postavite lozinku",

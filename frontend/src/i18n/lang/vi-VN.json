@@ -37,7 +37,7 @@
 			"usernameEmail": "Tên người dùng hoặc Email",
 			"usernamePlaceholder": "ví dụ: frederick",
 			"email": "Địa chỉ Email",
-			"emailPlaceholder": "ví dụ: frederic{'@'}vikunja.io",
+			"emailPlaceholder": "ví dụ: frederic{'@'}example.com",
 			"password": "Mật khẩu",
 			"forgotPassword": "Bạn quên mật khẩu?",
 			"resetPassword": "Reset mật khẩu của bạn",

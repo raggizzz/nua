@@ -65,7 +65,7 @@
 			"usernameEmail": "Gebruikersnaam of e-mailadres",
 			"usernamePlaceholder": "bv. frederick",
 			"email": "E-mailadres",
-			"emailPlaceholder": "bv. frederic{'@'}vikunja.io",
+			"emailPlaceholder": "bv. frederic{'@'}example.com",
 			"password": "Wachtwoord",
 			"passwordPlaceholder": "Je wachtwoord",
 			"forgotPassword": "Wachtwoord vergeten?",

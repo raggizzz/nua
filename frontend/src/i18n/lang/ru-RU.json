@@ -60,7 +60,7 @@
 			"usernameEmail": "Имя пользователя или Email",
 			"usernamePlaceholder": "напр. frederick",
 			"email": "Email адрес",
-			"emailPlaceholder": "напр. frederic{'@'}vikunja.io",
+			"emailPlaceholder": "напр. frederic{'@'}example.com",
 			"password": "Пароль",
 			"forgotPassword": "Забыли пароль?",
 			"resetPassword": "Сбросить пароль",

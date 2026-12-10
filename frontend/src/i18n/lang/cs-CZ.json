@@ -37,7 +37,7 @@
 			"usernameEmail": "Uživatelské jméno nebo e-mail",
 			"usernamePlaceholder": "např. Jarmil",
 			"email": "E-mailová adresa",
-			"emailPlaceholder": "např. jarmil{'@'}vikunja.io",
+			"emailPlaceholder": "např. jarmil{'@'}example.com",
 			"password": "Heslo",
 			"forgotPassword": "Zapomenuté heslo?",
 			"resetPassword": "Obnovit heslo",

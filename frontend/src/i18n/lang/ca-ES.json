@@ -65,7 +65,7 @@
 			"usernameEmail": "Nom d'usuari o adreça electrònica",
 			"usernamePlaceholder": "p. ex. joan",
 			"email": "Adreça electrònica",
-			"emailPlaceholder": "p. ex. joan{'@'}vikunja.io",
+			"emailPlaceholder": "p. ex. joan{'@'}example.com",
 			"password": "Contrasenya",
 			"passwordPlaceholder": "La teva contrasenya",
 			"forgotPassword": "Has oblidat la contrasenya?",

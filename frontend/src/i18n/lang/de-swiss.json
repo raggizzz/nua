@@ -65,7 +65,7 @@
 			"usernameEmail": "Benutzernamä oder E-Mail Adrässe",
 			"usernamePlaceholder": "z.B. Hansruedi",
 			"email": "E-Mail-Adresse",
-			"emailPlaceholder": "z.B. frederic{'@'}vikunja.io",
+			"emailPlaceholder": "z.B. frederic{'@'}example.com",
 			"password": "Passwort",
 			"passwordPlaceholder": "Dein Passwort",
 			"forgotPassword": "Passwort vergessen?",

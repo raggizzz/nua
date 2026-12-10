@@ -37,7 +37,7 @@
 			"usernameEmail": "Uporabniško ime ali e-poštni naslov",
 			"usernamePlaceholder": "npr. Janez",
 			"email": "E-poštni naslov",
-			"emailPlaceholder": "npr. janez{'@'}vikunja.io",
+			"emailPlaceholder": "npr. janez{'@'}example.com",
 			"password": "Geslo",
 			"forgotPassword": "Ste pozabili svoje geslo?",
 			"resetPassword": "Ponastavite geslo",

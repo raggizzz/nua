@@ -65,7 +65,7 @@
 			"usernameEmail": "Kullanıcı adı veya e-posta",
 			"usernamePlaceholder": "ör. Ahmet",
 			"email": "E-posta adresi",
-			"emailPlaceholder": "ör. ahmet{'@'}vikunja.io",
+			"emailPlaceholder": "ör. ahmet{'@'}example.com",
 			"password": "Şifre",
 			"passwordPlaceholder": "Şifren",
 			"forgotPassword": "Şifreni mi unuttun?",

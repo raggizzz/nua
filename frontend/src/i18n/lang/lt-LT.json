@@ -37,7 +37,7 @@
 			"usernameEmail": "Vartotojo vardas arba el. pašto adresas",
 			"usernamePlaceholder": "pvz.: frederick",
 			"email": "El. pašto adresas",
-			"emailPlaceholder": "pvz.: frederic{'@'}vikunja.io",
+			"emailPlaceholder": "pvz.: frederic{'@'}example.com",
 			"password": "Slaptažodis",
 			"forgotPassword": "Pamiršote slaptažodį?",
 			"resetPassword": "Pakeisti slaptažodį",

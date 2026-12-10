@@ -65,7 +65,7 @@
 			"usernameEmail": "Όνομα Χρήστη ή Διεύθυνση Email",
 			"usernamePlaceholder": "π.χ. Φρειδερίκος",
 			"email": "Διεύθυνση email",
-			"emailPlaceholder": "π.χ. freiderikos{'@'}vikunja.io",
+			"emailPlaceholder": "π.χ. freiderikos{'@'}example.com",
 			"password": "Κωδικός πρόσβασης",
 			"passwordPlaceholder": "Ο κωδικός πρόσβασής σας",
 			"forgotPassword": "Ξεχάσατε τον κωδικό σας πρόσβασης;",

@@ -40,7 +40,7 @@
 			"usernameEmail": "Käyttäjätunnus Tai Sähköpostiosoite",
 			"usernamePlaceholder": "esim. frederick",
 			"email": "Sähköpostiosoite",
-			"emailPlaceholder": "esim. frederic{'@'}vikunja.io",
+			"emailPlaceholder": "esim. frederic{'@'}example.com",
 			"password": "Salasana",
 			"forgotPassword": "Unohditko salasanasi?",
 			"resetPassword": "Palauta salasanasi",

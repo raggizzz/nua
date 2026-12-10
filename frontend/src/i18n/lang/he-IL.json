@@ -37,7 +37,7 @@
 			"usernameEmail": "שם משתמש או כתובת אימייל",
 			"usernamePlaceholder": "למשל david",
 			"email": "כתובת אימייל",
-			"emailPlaceholder": "למשל david{'@'}vikunja.io",
+			"emailPlaceholder": "למשל david{'@'}example.com",
 			"password": "סיסמה",
 			"forgotPassword": "שכחת סיסמתך?",
 			"resetPassword": "לאפס סיסמתך",

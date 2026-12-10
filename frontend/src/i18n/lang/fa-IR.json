@@ -64,7 +64,7 @@
 			"usernameEmail": "نام کاربری یا آدرس ایمیل",
 			"usernamePlaceholder": "مثلاً frederick",
 			"email": "آدرس ایمیل",
-			"emailPlaceholder": "مثلاً frederic{'@'}vikunja.io",
+			"emailPlaceholder": "مثلاً frederic{'@'}example.com",
 			"password": "رمز عبور",
 			"forgotPassword": "رمز عبور خود را فراموش کرده‌اید؟",
 			"resetPassword": "بازنشانی رمز عبور",

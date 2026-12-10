@@ -65,7 +65,7 @@
 			"usernameEmail": "ユーザー名またはメールアドレス",
 			"usernamePlaceholder": "例: frederick",
 			"email": "メールアドレス",
-			"emailPlaceholder": "例: frederic{'@'}vikunja.io",
+			"emailPlaceholder": "例: frederic{'@'}example.com",
 			"password": "パスワード",
 			"passwordPlaceholder": "パスワード",
 			"forgotPassword": "パスワードをお忘れですか？",

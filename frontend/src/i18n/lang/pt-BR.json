@@ -63,9 +63,9 @@
 		"auth": {
 			"username": "Nome de usuário",
 			"usernameEmail": "Nome de usuário ou endereço de e-mail",
-			"usernamePlaceholder": "por exemplo, frederick",
+			"usernamePlaceholder": "por exemplo, ana.souza",
 			"email": "Endereço de e-mail",
-			"emailPlaceholder": "por exemplo, frederic{'@'}vikunja.io",
+			"emailPlaceholder": "por exemplo, ana{'@'}exemplo.com",
 			"password": "Senha",
 			"passwordPlaceholder": "Sua senha",
 			"forgotPassword": "Esqueceu sua senha?",

@@ -22,6 +22,7 @@ const show = computed(() => migratorsEnabled.value
 		<XButton
 			:to="{ name: 'migrate.start' }"
 			:shadow="false"
+			class="mbe-5"
 		>
 			{{ $t('home.project.import') }}
 		</XButton>
