@@ -1,0 +1,19 @@
+# Nua na VPS
+# 1. Troque USUARIO pelo usuário do Docker Hub e preencha o .env (veja .env.example).
+# 2. docker compose up -d
+# O Nua fica em http://IP-DA-VPS:3456 (coloque um proxy com HTTPS na frente, ex.: Caddy).
+services:
+  nua:
+    image: USUARIO/nua:latest
+    restart: unless-stopped
+    ports:
+      - "3456:3456"
+    environment:
+      VIKUNJA_SERVICE_PUBLICURL: ${NUA_PUBLIC_URL}
+      VIKUNJA_SERVICE_SECRET: ${NUA_SECRET}
+      VIKUNJA_SERVICE_ENABLEREGISTRATION: ${NUA_REGISTRATION:-true}
+      VIKUNJA_DATABASE_TYPE: sqlite
+      VIKUNJA_DATABASE_PATH: /db/nua.db
+    volumes:
+      - ./data/files:/app/vikunja/files
+      - ./data/db:/db
