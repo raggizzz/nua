@@ -16,3 +16,10 @@ docker-manifest-unstable.tmpl
 /frontend/node_modules/
 /frontend/.direnv
 /frontend/dist
+
+# Nua local dev (never ship)
+config.yml
+dev-data/
+nua-api.exe
+.claude/
+/frontend/.env.local

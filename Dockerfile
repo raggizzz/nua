@@ -44,7 +44,8 @@ LABEL org.opencontainers.image.url='https://vikunja.io'
 LABEL org.opencontainers.image.documentation='https://vikunja.io/docs'
 LABEL org.opencontainers.image.source='https://code.vikunja.io/vikunja'
 LABEL org.opencontainers.image.licenses='AGPLv3'
-LABEL org.opencontainers.image.title='Vikunja'
+LABEL org.opencontainers.image.title='Nua'
+LABEL org.opencontainers.image.description='Nua — fork do Vikunja com novo design'
 
 WORKDIR /app/vikunja
 ENTRYPOINT [ "/app/vikunja/vikunja" ]
