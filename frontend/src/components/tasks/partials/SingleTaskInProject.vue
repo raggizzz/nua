@@ -413,15 +413,16 @@ defineExpose({
 .task {
 	display: flex;
 	flex-wrap: wrap;
-	padding: .4rem;
+	padding: .6rem .75rem;
 	transition: background-color $transition;
 	align-items: center;
 	cursor: pointer;
 	border-radius: $radius;
 	border: 2px solid transparent;
+	font-size: .9rem;
 
 	&:hover {
-		background-color: var(--grey-100);
+		background-color: var(--grey-50);
 	}
 
 	// Square corners and an edge painted over the border box, so adjacent selected rows join up.
@@ -470,7 +471,13 @@ defineExpose({
 
 	.dueDate {
 		display: inline-block;
-		margin-inline-start: 5px;
+		margin-inline-start: 8px;
+		color: var(--text-muted);
+		font-size: .8125rem;
+
+		.is-italic {
+			font-style: normal !important;
+		}
 
 		&:focus-visible {
 			box-shadow: none;
@@ -488,9 +495,10 @@ defineExpose({
 
 	.task-project {
 		inline-size: auto;
-		color: var(--grey-400);
-		font-size: .9rem;
+		color: var(--text-muted);
+		font-size: .8125rem;
 		white-space: nowrap;
+		margin-inline-end: .35rem;
 	}
 
 	.tasktext :deep(.color-bubble),

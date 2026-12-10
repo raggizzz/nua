@@ -21,17 +21,19 @@ withDefaults(defineProps<{
 
 <style lang="scss" scoped>
 .is-done {
-  // bright brand green with fixed dark text passes contrast in both themes
-  background: var(--success);
-  color: hsl(215, 27.9%, 16.9%);
-  padding: .5rem;
-  font-weight: bold;
+  // Nua signature: lime pill with ink text (passes contrast in both themes)
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: .45rem .7rem;
+  font-weight: 600;
+  font-size: .8125rem;
   line-height: 1;
-  border-radius: 4px;
+  border-radius: 999px;
   text-align: center;
 }
 
 .is-done--small {
-	padding: .2rem .3rem;
+	padding: .25rem .5rem;
+	font-size: .75rem;
 }
 </style>

@@ -1,5 +1,6 @@
 import './client/inviteLink'
 import {createApp} from 'vue'
+import '@fontsource-variable/geist'
 import {VueQueryPlugin} from '@tanstack/vue-query'
 
 import pinia from './pinia'

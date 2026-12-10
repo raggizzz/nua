@@ -6,7 +6,7 @@
 			'is-light-background': backgroundIsLight,
 		}"
 		:style="{
-			'border-inline-start': project.hex_color ? `0.25rem solid ${project.hex_color}` : undefined,
+			'--project-color': project.hex_color ? (project.hex_color.startsWith('#') ? project.hex_color : `#${project.hex_color}`) : undefined,
 			'background-image': blurHashUrl ? `url(${blurHashUrl})` : undefined,
 		}"
 	>
@@ -114,12 +114,31 @@ const textOnlyDescription = computed(() => htmlToPreviewText(props.project.descr
 
 <style lang="scss" scoped>
 .project-card {
-	--project-card-padding: 1rem;
+	--project-card-padding: 1.1rem;
 	background: var(--white);
 	padding: var(--project-card-padding);
-	border-radius: $radius;
-	box-shadow: var(--shadow-sm);
-	transition: box-shadow $transition;
+	border-radius: $radius-large;
+	border: 1px solid var(--grey-200);
+	box-shadow: none;
+	transition: box-shadow $transition, border-color $transition, transform $transition;
+
+	// project colour as a small dot instead of a heavy side bar
+	&::before {
+		content: "";
+		position: absolute;
+		inset-block-start: var(--project-card-padding);
+		inset-inline-start: var(--project-card-padding);
+		inline-size: 10px;
+		block-size: 10px;
+		border-radius: 50%;
+		background: var(--project-color, var(--grey-300));
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--project-color, var(--grey-300)) 20%, transparent);
+		z-index: 1;
+	}
+
+	&.has-background::before {
+		display: none;
+	}
 	position: relative;
 
 	display: flex;
@@ -127,7 +146,9 @@ const textOnlyDescription = computed(() => htmlToPreviewText(props.project.descr
 	flex-wrap: wrap;
 
 	&:hover {
+		border-color: var(--grey-300);
 		box-shadow: var(--shadow-md);
+		transform: translateY(-1px);
 	}
 
 	&:active,
@@ -170,10 +191,11 @@ const textOnlyDescription = computed(() => htmlToPreviewText(props.project.descr
 .project-title {
 	align-self: flex-end;
 	font-family: $vikunja-font;
-	font-weight: 400;
-	font-size: 1.5rem;
+	font-weight: 600;
+	font-size: 1.125rem;
+	letter-spacing: -0.02em;
 	line-height: var(--title-line-height);
-	color: var(--text);
+	color: var(--text-strong);
 	inline-size: 100%;
 	margin-block-end: 0;
 	max-block-size: calc(100% - (var(--project-card-padding) + 1rem)); // padding & height of the "is archived" badge

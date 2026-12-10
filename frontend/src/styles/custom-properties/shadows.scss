@@ -1,25 +1,15 @@
-// Box-shadow tokens (--shadow-xs/sm/md/lg) built from the grey color scale.
-// Dark mode overrides strengthen the shadows for contrast on dark backgrounds.
+// Box-shadow tokens. Nua keeps shadows soft and rare: borders do most of the work.
 
 :root {
-  --shadow-xs: 0 1px 3px hsla(var(--grey-500-hsl), .12),
-               0 1px 2px hsla(var(--grey-500-hsl), .24);
-  --shadow-sm: 0 3px 6px hsla(var(--grey-500-hsl), .12),
-               0 2px 4px hsla(var(--grey-500-hsl), .10);
-  --shadow-md: 0 10px 20px hsla(var(--grey-500-hsl), .12),
-               0 3px 6px hsla(var(--grey-500-hsl), .08);
-  --shadow-lg: 0 15px 25px hsla(var(--grey-500-hsl), .12),
-               0 5px 10px hsla(var(--grey-500-hsl), .05);
+  --shadow-xs: 0 1px 2px hsla(240, 6%, 10%, .05);
+  --shadow-sm: 0 1px 2px hsla(240, 6%, 10%, .05), 0 1px 3px hsla(240, 6%, 10%, .04);
+  --shadow-md: 0 4px 12px hsla(240, 6%, 10%, .06), 0 1px 3px hsla(240, 6%, 10%, .05);
+  --shadow-lg: 0 16px 40px hsla(240, 6%, 10%, .10), 0 2px 6px hsla(240, 6%, 10%, .05);
 
   &.dark {
-    // Even darker shadows for dark mode
-    --shadow-xs: 0 1px 3px hsla(var(--grey-50-hsl), 0.4),
-                 0 1px 2px hsla(var(--grey-50-hsl), 0.8);
-    --shadow-sm: 0 3px 6px hsla(var(--grey-50-hsl), 0.8),
-                 0 2px 4px hsla(var(--grey-50-hsl), 0.6);
-    --shadow-md: 0 10px 20px hsla(var(--grey-50-hsl), 0.8),
-                 0 3px 6px hsla(var(--grey-50-hsl), 0.6);
-    --shadow-lg: 0 15px 25px hsla(var(--grey-50-hsl), 0.8),
-                 0 5px 10px hsla(var(--grey-50-hsl), 0.4);
+    --shadow-xs: 0 1px 2px hsla(0, 0%, 0%, .5);
+    --shadow-sm: 0 1px 3px hsla(0, 0%, 0%, .5);
+    --shadow-md: 0 6px 16px hsla(0, 0%, 0%, .5);
+    --shadow-lg: 0 18px 44px hsla(0, 0%, 0%, .6);
   }
 }

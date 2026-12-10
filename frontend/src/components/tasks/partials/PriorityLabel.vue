@@ -51,22 +51,38 @@ const minimumPriority = computed(() => {
 </script>
 
 <style lang="scss" scoped>
+.priority-label {
+	display: inline-flex;
+	align-items: center;
+	gap: .3rem;
+	font-size: .75rem;
+	font-weight: 550;
+	line-height: 1;
+	padding: .28rem .5rem;
+	border-radius: 999px;
+	white-space: nowrap;
+	vertical-align: middle;
+}
+
 .high-priority {
 	color: var(--danger-text);
+	background: hsla(var(--danger-h), var(--danger-s), var(--danger-l), .1);
 	inline-size: auto !important; // To override the width set in tasks
 }
 
 .not-so-high {
-	color: var(--warning);
+	color: hsl(var(--warning-h), 90%, 32%);
+	background: hsla(var(--warning-h), var(--warning-s), var(--warning-l), .14);
 }
 
 .negligible {
-	color: var(--info);
+	color: var(--grey-600);
+	background: var(--grey-100);
 }
 
 .icon {
-	vertical-align: top;
 	inline-size: auto !important;
-	padding-inline-end: .5rem;
+	block-size: auto;
+	font-size: .7rem;
 }
 </style>

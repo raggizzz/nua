@@ -1,0 +1,22 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "nua-web",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd frontend && node node_modules/vite/bin/vite.js --port 5173 --strictPort"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "nua-api",
+      "runtimeExecutable": "./nua-api.exe",
+      "runtimeArgs": [
+        "web"
+      ],
+      "port": 3456
+    }
+  ]
+}

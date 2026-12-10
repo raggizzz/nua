@@ -14,8 +14,8 @@
 				:aria-label="$t('navigation.home')"
 			>
 				<Logo
-					width="164"
-					height="48"
+					width="112"
+					height="36"
 				/>
 			</RouterLink>
 			<menu class="menu-list other-menu-items">
@@ -106,6 +106,9 @@
 				class="menu"
 				:aria-label="$t('project.pseudo.favorites.title')"
 			>
+				<p class="menu-label">
+					{{ $t('project.pseudo.favorites.title') }}
+				</p>
 				<ProjectsNavigation
 					:model-value="favoriteProjects"
 					:can-edit-order="false"
@@ -118,6 +121,9 @@
 				class="menu"
 				:aria-label="$t('navigation.savedFilters')"
 			>
+				<p class="menu-label">
+					{{ $t('navigation.savedFilters') }}
+				</p>
 				<ProjectsNavigation
 					:model-value="savedFilterProjects"
 					:can-edit-order="false"
@@ -129,6 +135,9 @@
 				class="menu"
 				:aria-label="$t('project.projects')"
 			>
+				<p class="menu-label">
+					{{ $t('project.projects') }}
+				</p>
 				<ProjectsNavigation
 					:model-value="projects"
 					:can-edit-order="true"
@@ -137,10 +146,32 @@
 			</nav>
 		</template>
 
-		<PoweredByLink
-			class="mbs-auto"
-			utm-medium="navigation"
-		/>
+		<nav
+			class="menu bottom-menu"
+			:aria-label="$t('navigation.settings')"
+		>
+			<menu class="menu-list other-menu-items">
+				<li>
+					<RouterLink :to="{ name: 'user.settings'}">
+						<span class="menu-item-icon icon">
+							<Icon icon="cog" />
+						</span>
+						{{ $t('navigation.settings') }}
+					</RouterLink>
+				</li>
+				<li>
+					<a
+						href="#"
+						@click.prevent="baseStore.setKeyboardShortcutsActive(true)"
+					>
+						<span class="menu-item-icon icon">
+							<Icon :icon="['far', 'circle-question']" />
+						</span>
+						{{ $t('navigation.help') }}
+					</a>
+				</li>
+			</menu>
+		</nav>
 
 		<div
 			v-if="!isMobile"
@@ -155,7 +186,6 @@
 import {computed} from 'vue'
 
 import {SHORTCUTS} from '@/constants/shortcuts'
-import PoweredByLink from '@/components/home/PoweredByLink.vue'
 import Logo from '@/components/home/Logo.vue'
 import Loading from '@/components/misc/Loading.vue'
 
@@ -181,15 +211,12 @@ const savedFilterProjects = computed(() => projectList.savedFilterProjects)
 
 <style lang="scss" scoped>
 .logo {
-	display: block;
-
-	padding-inline-start: 1rem;
-	margin-inline-end: 1rem;
-	margin-block-end: 1rem;
-
-	@media screen and (min-width: $tablet) {
-		display: none;
-	}
+	display: flex;
+	align-items: center;
+	block-size: $navbar-height;
+	flex: 0 0 auto;
+	padding-inline: 1.25rem;
+	margin-block-end: .75rem;
 }
 
 .menu-container {
@@ -197,14 +224,16 @@ const savedFilterProjects = computed(() => projectList.savedFilterProjects)
 
 	display: flex;
 	flex-direction: column;
-	background: var(--site-background);
+	background: var(--white);
+	border-inline-end: 1px solid var(--grey-200);
 	color: $vikunja-nav-color;
-	padding: 1rem 0;
+	padding: 0 0 1rem;
 	transition: transform $transition-duration ease-in;
 	position: fixed;
-	inset-block-start: $navbar-height;
+	inset-block-start: 0;
 	inset-block-end: 0;
 	inset-inline-start: 0;
+	z-index: 31;
 	transform: translateX(-100%);
 	inline-size: var(--sidebar-width);
 	overflow-y: auto;
@@ -214,9 +243,9 @@ const savedFilterProjects = computed(() => projectList.savedFilterProjects)
 	}
 
 	@media screen and (max-width: $tablet) {
-		inset-block-start: 0;
-		inline-size: 70vw;
-		z-index: 20;
+		inline-size: min(80vw, 300px);
+		z-index: 32;
+		box-shadow: var(--shadow-lg);
 	}
 
 	&.is-active {
@@ -242,28 +271,80 @@ const savedFilterProjects = computed(() => projectList.savedFilterProjects)
 
 	&:hover,
 	&:active {
-		background-color: var(--primary);
+		background-color: var(--grey-300);
 	}
 }
 
-.top-menu .menu-list {
+.menu {
+	padding-inline: .75rem;
+}
+
+.menu-label {
+	font-size: .6875rem;
+	font-weight: 600;
+	letter-spacing: .06em;
+	text-transform: uppercase;
+	color: var(--grey-400);
+	padding-inline: .75rem;
+	margin-block: 1.25rem .35rem;
+}
+
+.top-menu .menu-list,
+.bottom-menu .menu-list {
 	li {
-		font-weight: 600;
-		font-family: $vikunja-font;
+		font-weight: 500;
+		block-size: auto;
+		margin-block-end: 2px;
+
+		&:hover {
+			background: transparent;
+		}
 	}
 
-	.list-menu-link,
 	li > a {
-		padding-inline-start: 2rem;
-		display: inline-block;
+		display: flex;
+		align-items: center;
+		gap: .1rem;
+		inline-size: 100%;
+		padding: .55rem .75rem;
+		border-radius: $radius;
+		color: var(--grey-600);
+		transition: background-color $transition, color $transition;
 
 		.icon {
-			padding-block-end: .25rem;
+			inline-size: 1.25rem;
+			margin-inline-end: .5rem;
+			padding: 0;
+			color: var(--grey-400);
+			transition: color $transition;
+		}
+
+		&:hover {
+			background: var(--grey-100);
+			color: var(--grey-900);
+
+			.icon {
+				color: var(--grey-700);
+			}
+		}
+
+		&.router-link-exact-active {
+			background: var(--grey-100);
+			color: var(--grey-900);
+			font-weight: 600;
+
+			.icon {
+				color: var(--grey-900);
+			}
 		}
 	}
 }
 
-.menu + .menu {
-	padding-block-start: math.div($navbar-padding, 2);
+.bottom-menu {
+	margin-block-start: auto;
+	padding-block-start: .75rem;
+	border-block-start: 1px solid var(--grey-200);
+	margin-inline: .75rem;
+	padding-inline: 0;
 }
 </style>

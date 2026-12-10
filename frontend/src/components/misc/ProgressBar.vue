@@ -27,10 +27,10 @@ withDefaults(defineProps<{
 
 <style lang="scss" scoped>
 .progress-bar {
-	--progress-height: #{$size-normal};
-	--progress-bar-background-color: var(--border-light, #{$border-light});
-	--progress-value-background-color: var(--grey-500, #{$text});
-	--progress-border-radius: #{$radius};
+	--progress-height: 5px;
+	--progress-bar-background-color: var(--grey-100);
+	--progress-value-background-color: var(--grey-900, #{$text});
+	--progress-border-radius: 999px;
 	--progress-indeterminate-duration: 1.5s;
 
 	appearance: none;
@@ -39,7 +39,8 @@ withDefaults(defineProps<{
 	block-size: var(--progress-height);
 	overflow: hidden;
 	padding: 0;
-	min-inline-size: 6vw;
+	min-inline-size: 4vw;
+	max-inline-size: 140px;
 
 	inline-size: 50px;
 	margin: 0 .5rem 0 0;
@@ -119,7 +120,7 @@ withDefaults(defineProps<{
 	}
 
 	&.is-small {
-		--progress-height: #{$size-small};
+		--progress-height: 4px;
 	}
 }
 

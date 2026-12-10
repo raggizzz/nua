@@ -73,9 +73,8 @@ const showLoading = useDelayedLoading(() => props.loading)
 
 <style lang="scss" scoped>
 .button {
-	// Button text must stay white regardless of theme, so we use a fixed value
-	// instead of var(--white) which changes in dark mode.
-	--button-text-color: #ffffff;
+	// Text on the ink button flips with the theme (white on black, black on white).
+	--button-text-color: var(--on-primary);
 
 	// Base structure (replaces Bulma's .button)
 	display: inline-flex;
@@ -89,15 +88,15 @@ const showLoading = useDelayedLoading(() => props.loading)
 	// Custom styles
 	transition: all $transition;
 	border: 0;
-	text-transform: uppercase;
-	font-size: 0.85rem;
-	font-weight: bold;
+	font-size: 0.875rem;
+	font-weight: 550;
+	letter-spacing: -0.01em;
 	block-size: auto;
-	min-block-size: $button-height;
-	box-shadow: var(--shadow-sm);
+	min-block-size: 36px;
+	box-shadow: none;
 	line-height: 1;
-	padding-inline: .5rem;
-	gap: .25rem;
+	padding-inline: .9rem;
+	gap: .45rem;
 
 	// Default/Primary variant colors
 	background-color: var(--primary);
@@ -109,8 +108,12 @@ const showLoading = useDelayedLoading(() => props.loading)
 	}
 
 	&:hover {
-		box-shadow: var(--shadow-md);
+		box-shadow: none;
 		background-color: var(--primary-dark, color-mix(in srgb, var(--primary) 85%, black));
+	}
+
+	&:active {
+		transform: translateY(1px);
 	}
 
 	&:focus,
@@ -124,7 +127,7 @@ const showLoading = useDelayedLoading(() => props.loading)
 	&:active,
 	&:focus,
 	&:focus:not(:active) {
-		box-shadow: var(--shadow-xs) !important;
+		box-shadow: none !important;
 	}
 
 	&[disabled],
@@ -150,11 +153,14 @@ const showLoading = useDelayedLoading(() => props.loading)
 
 	// Secondary/Outlined variant
 	&.is-outlined {
-		background-color: var(--scheme-main);
+		background-color: var(--white);
 		color: var(--grey-900);
+		border: 1px solid var(--grey-200);
 
 		&:hover {
-			color: var(--grey-600);
+			color: var(--grey-900);
+			background-color: var(--grey-50);
+			border-color: var(--grey-300);
 		}
 	}
 

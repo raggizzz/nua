@@ -19,35 +19,32 @@ withDefaults(defineProps<{
 
 <style lang="scss" scoped>
 .switch-view {
-	background: var(--white);
+	background: var(--grey-100);
 	display: inline-flex;
+	gap: 2px;
 	border-radius: $radius;
-	font-size: .75rem;
-	box-shadow: var(--shadow-sm);
-	padding: .5rem;
+	font-size: .8125rem;
+	padding: 3px;
 }
 
 ::v-slotted(.switch-view-button) {
-	padding: .25rem .5rem;
+	padding: .4rem .8rem;
 	display: block;
 	white-space: nowrap;
-	border-radius: $radius;
-	transition: all 100ms;
-
-	&:not(:last-child) {
-		margin-inline-end: .5rem;
-	}
+	border-radius: $radius-small;
+	color: var(--text-muted);
+	font-weight: 500;
+	transition: color $transition, background-color $transition, box-shadow $transition;
 
 	&:hover {
-		color: var(--switch-view-color);
-		background: var(--switch-view-active-background);
+		color: var(--text-strong);
 	}
 
 	&.is-active {
 		color: var(--switch-view-color);
 		background: var(--switch-view-active-background);
-		font-weight: bold;
-		box-shadow: var(--shadow-xs);
+		font-weight: 600;
+		box-shadow: var(--shadow-sm);
 	}
 }
 </style>

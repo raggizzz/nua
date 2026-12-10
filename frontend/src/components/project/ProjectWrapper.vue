@@ -212,9 +212,11 @@ function getViewRoute(view: ProjectView) {
 	display: inline-flex;
 	align-items: center;
 	gap: .25rem;
-	font-weight: bold;
+	font-weight: 600;
 	color: var(--switch-view-color);
-	background: var(--switch-view-active-background);
+	background: var(--grey-100);
+	border-radius: $radius;
+	padding: .45rem .8rem;
 }
 
 .dropdown-icon {
@@ -227,13 +229,14 @@ function getViewRoute(view: ProjectView) {
 }
 
 .project-title-print {
-	display: none;
-	font-size: 1.75rem;
-	text-align: center;
-	margin-block-end: .5rem;
+	font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+	font-weight: 650 !important;
+	letter-spacing: -0.04em;
+	line-height: 1.1;
+	margin-block: .25rem 1.25rem;
 
-	@media print {
-		display: block;
+	@media screen and (max-width: $tablet) {
+		display: none;
 	}
 }
 </style>

@@ -13,8 +13,8 @@ export function useTitle(
 
 	const completeTitle = computed(() =>
 		(typeof pageTitle.value === 'undefined' || pageTitle.value === '')
-			? 'Vikunja'
-			: `${pageTitle.value} | Vikunja`,
+			? 'Nua'
+			: `${pageTitle.value} | Nua`,
 	)
 
 	return useTitleVueUse(completeTitle, options)

@@ -1,3 +1,24 @@
+# Nua
+
+**Só o essencial.** Tarefas, projetos e prazos do seu grupo — claros, calmos e rápidos.
+
+O Nua é um fork do [Vikunja](https://github.com/go-vikunja/vikunja) com identidade visual própria:
+paleta monocromática (tinta + verde-limão), fonte Geist, menu lateral limpo, busca no topo (Ctrl K),
+etiquetas em pílula, quadro Kanban e telas de login redesenhadas, e tradução pt-BR completa.
+
+Licença: AGPL-3.0, como o projeto original. O código deste fork precisa continuar público
+para quem usar o Nua pela rede, e os avisos de licença e autoria do Vikunja permanecem.
+
+## Rodando localmente
+
+1. Backend (Go 1.27+, com gcc para o SQLite): `go build -o nua-api.exe .` e depois `./nua-api.exe web`
+   usando um `config.yml` na raiz (veja `config-raw.json` para as opções; `/config.yml` e `/dev-data/` não vão pro git).
+2. Front: em `frontend/`, crie `.env.local` com `DEV_PROXY=http://127.0.0.1:3456`, rode `pnpm install` e `pnpm dev`.
+
+---
+
+*README original do Vikunja abaixo.*
+
 <img src="https://vikunja.io/images/vikunja-logo.svg" alt="" style="display: block;width: 50%;margin: 0 auto;" width="50%"/>
 
 [![Build Status](https://github.com/go-vikunja/vikunja/actions/workflows/ci.yml/badge.svg)](https://github.com/go-vikunja/vikunja/actions/workflows/ci.yml)

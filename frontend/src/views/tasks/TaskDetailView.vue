@@ -1441,10 +1441,12 @@ h2 .button {
 		background-color: transparent;
 		box-shadow: none;
 
-		// bright brand green with fixed dark text passes contrast in both themes
+		// Nua lime with ink text passes contrast in both themes
 		&.is-pending {
-			background-color: var(--success);
-			color: hsl(215, 27.9%, 16.9%);
+			background-color: var(--accent);
+			border-color: transparent;
+			color: var(--on-accent);
+			font-weight: 600;
 
 			&:hover,
 			&:focus {

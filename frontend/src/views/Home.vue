@@ -1,8 +1,16 @@
 <template>
-	<div class="content has-text-centered">
-		<h1 v-if="salutation">
-			{{ salutation }}
-		</h1>
+	<div class="content home is-max-width-desktop">
+		<header class="home-header">
+			<p class="home-eyebrow">
+				{{ today }}
+			</p>
+			<h1
+				v-if="salutation"
+				class="home-title"
+			>
+				{{ salutation }}
+			</h1>
+		</header>
 
 		<Message
 			v-if="deletionScheduledAt !== null"
@@ -20,15 +28,17 @@
 			</RouterLink>
 		</Message>
 		<AddTask
-			class="is-max-width-desktop"
+			class="home-add-task"
 			@tasksAdded="updateTaskKey"
 		/>
 		<ImportHint v-if="tasksLoaded" />
 		<div
 			v-if="authStore.settings.frontend_settings.show_last_viewed !== false && projectHistory.length > 0"
-			class="is-max-width-desktop has-text-start mbs-4"
+			class="home-section"
 		>
-			<h2>{{ $t('home.lastViewed') }}</h2>
+			<h2 class="home-section-title">
+				{{ $t('home.lastViewed') }}
+			</h2>
 			<ProjectCardGrid
 				v-cy="'projectCardGrid'"
 				:projects="projectHistory"
@@ -49,6 +59,7 @@
 <script lang="ts" setup>
 import {ref, computed, watch} from 'vue'
 import {useRoute, useRouter} from 'vue-router'
+import {useI18n} from 'vue-i18n'
 
 import Message from '@/components/misc/Message.vue'
 import ShowTasks from '@/views/tasks/ShowTasks.vue'
@@ -67,6 +78,13 @@ import {useAuthStore} from '@/stores/auth'
 import {useBaseStore} from '@/stores/base'
 
 const salutation = useDaytimeSalutation()
+
+const {locale} = useI18n({useScope: 'global'})
+const today = computed(() => new Intl.DateTimeFormat(locale.value, {
+	weekday: 'long',
+	day: 'numeric',
+	month: 'long',
+}).format(new Date()))
 
 const authStore = useAuthStore()
 const projectList = useProjects()
@@ -129,7 +147,49 @@ function handleClearLabelFilter() {
 </script>
 
 <style scoped lang="scss">
+.home {
+	text-align: start;
+}
+
+.home-header {
+	margin-block: .5rem 1.5rem;
+}
+
+.home-eyebrow {
+	margin: 0 0 .35rem !important;
+	font-size: .8125rem;
+	font-weight: 500;
+	color: var(--text-muted);
+
+	&::first-letter {
+		text-transform: uppercase;
+	}
+}
+
+.content .home-title {
+	font-size: clamp(1.75rem, 3vw, 2.375rem);
+	letter-spacing: -0.04em;
+	line-height: 1.1;
+	margin: 0 !important;
+}
+
+.home-add-task {
+	margin-block-end: 2rem;
+}
+
+.home-section {
+	margin-block-end: 2rem;
+}
+
+.content .home-section-title,
+.show-tasks :deep(h3) {
+	font-size: 1rem;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	margin-block-end: .75rem;
+}
+
 .show-tasks {
-	margin-block-start: 2rem;
+	margin-block-start: 0;
 }
 </style>

@@ -23,12 +23,18 @@ const menuActive = computed(() => baseStore.menuActive)
 </script>
 
 <style lang="scss" scoped>
-$line-width: 2rem;
-$size: $line-width + 1rem;
+$line-width: 1.05rem;
+$size: 2.375rem;
 
 .menu-show-button {
 	min-block-size: $size;
 	inline-size: $size;
+	border-radius: $radius;
+	transition: background-color $transition;
+
+	&:hover {
+		background: var(--grey-100);
+	}
 
 	position: relative;
 
@@ -39,38 +45,38 @@ $size: $line-width + 1rem;
 		content: '';
 		display: block;
 		position: absolute;
-		block-size: 3px;
+		block-size: 2px;
 		inline-size: $line-width;
 		inset-inline-start: 50%;
 		transform: $transform-x;
-		background-color: var(--grey-400);
+		background-color: var(--grey-500);
 		border-radius: 2px;
 		transition: all $transition;
 	}
 
 	&::before {
 		inset-block-start: 50%;
-		transform: $transform-x translateY(-0.4rem)
+		transform: $transform-x translateY(-0.2rem)
 	}
 
 	&::after {
 		inset-block-end: 50%;
-		transform: $transform-x translateY(0.4rem)
+		transform: $transform-x translateY(0.2rem)
 	}
 
 	&:hover,
 	&:focus {
 		&::before,
 		&::after {
-			background-color: var(--grey-600);
+			background-color: var(--grey-900);
 		}
 
 		&::before {
-			transform: $transform-x translateY(-0.5rem);
+			transform: $transform-x translateY(-0.26rem);
 		}
 
 		&::after {
-			transform: $transform-x translateY(0.5rem)
+			transform: $transform-x translateY(0.26rem)
 		}
 	}
 }

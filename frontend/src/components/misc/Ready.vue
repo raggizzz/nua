@@ -116,8 +116,7 @@ const baseStore = useBaseStore()
 }
 
 .offline {
-	background: url('@/assets/llama-nightscape.jpg') no-repeat center;
-	background-size: cover;
+	background: radial-gradient(circle at 70% 80%, hsla(76, 86%, 63%, .22), transparent 55%), #18181b;
 	block-size: 100vh;
 }
 

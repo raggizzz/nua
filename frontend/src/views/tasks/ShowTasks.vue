@@ -330,8 +330,10 @@ watchEffect(() => setTitle(pageTitle.value))
 }
 
 .llama-cool {
-	margin: 3rem auto 0;
+	margin: 2.5rem auto 0;
 	display: block;
+	inline-size: 240px;
+	block-size: auto;
 }
 
 .label-filter-info {

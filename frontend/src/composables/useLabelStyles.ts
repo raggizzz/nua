@@ -1,5 +1,4 @@
 import type {Label} from '@/client/generated'
-import {getTextColor} from '@/helpers/color/getTextColor'
 
 export function getLabelColor(label: Label): string {
 	const color = label.hex_color ?? ''
@@ -13,9 +12,16 @@ export function getLabelColor(label: Label): string {
 export function useLabelStyles() {
 	function getLabelStyles(label: Label) {
 		const color = getLabelColor(label)
+		// Nua: soft tinted pills instead of saturated blocks.
+		if (!color) {
+			return {
+				'background': 'var(--grey-100)',
+				'color': 'var(--grey-800)',
+			}
+		}
 		return {
-			'background': color || 'var(--grey-200)',
-			'color': color ? getTextColor(color) : 'var(--grey-800)',
+			'background': `color-mix(in srgb, ${color} 14%, var(--white))`,
+			'color': `color-mix(in srgb, ${color} 55%, var(--text-strong))`,
 		}
 	}
 

@@ -209,7 +209,7 @@ onBeforeUnmount(() => {
 	}
 
 	@media screen and (min-width: $tablet) {
-		padding: $navbar-height + 1.5rem 1.5rem 0 1.5rem;
+		padding: $navbar-height + 2rem 2.5rem 2rem 2.5rem;
 	}
 
 	&.is-menu-enabled {
@@ -238,7 +238,8 @@ onBeforeUnmount(() => {
 	inset-inline-end: 0;
 	block-size: 100vh;
 	inline-size: 100vw;
-	background: hsla(var(--grey-100-hsl), 0.8);
+	background: hsla(240, 6%, 10%, .35);
+	backdrop-filter: blur(2px);
 	z-index: 5;
 	opacity: 0;
 	transition: all $transition;
